@@ -1,0 +1,10 @@
+Beispielguss AG (fiktiv) · Gießereistraße 12 · 70000 Beispielstadt
+
+Lieferant: Beispielguss AG
+Rechnungsnummer: BG-77810
+Rechnungsdatum: 20.11.2026
+Netto: 12.480,00 EUR
+USt-Satz: 19 %
+Brutto: 14.851,20 EUR
+
+Position 1: Gussgehäuse Typ K4, 160 Stück

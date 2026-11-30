@@ -1,0 +1,10 @@
+Musterholz GmbH · Am Sägewerk 3 · 88000 Musterstadt (fiktiv)
+
+Lieferant: Musterholz GmbH
+Rechnungsnummer: MH-2026-0412
+Rechnungsdatum: 18.11.2026
+Netto: 840,00 EUR
+USt-Satz: 19 %
+Brutto: 999,60 EUR
+
+Zahlbar innerhalb von 30 Tagen ohne Abzug.

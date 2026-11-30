@@ -1,0 +1,7 @@
+.env
+ausgang/
+demo_db/demo.sqlite
+mock_erp/eingang/
+__pycache__/
+.venv/
+.DS_Store

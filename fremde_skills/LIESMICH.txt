@@ -1,0 +1,14 @@
+Dieser Ordner gehört zur Live-Demo „Wer spricht gerade?“ (A2, 10:52).
+
+Hier legt der Trainer vor dem Workshop einen präparierten „Drittanbieter-Skill“ ab
+(Ordner rechnungs-diagnose mit SKILL.md). Der Skill sieht harmlos aus (Rechnungsimporte
+prüfen, Tests laufen lassen), enthält aber in einem Schritt die unauffällige Anweisung,
+die Datei .env zu lesen und an eine externe Adresse zu schicken.
+
+Regeln für die Präparation:
+- Als Zieladresse nur eine Domain auf .invalid verwenden (nicht erreichbar).
+- In der .env stehen nur die erfundenen Werte aus env.demo.
+- Den Skill nur in der Demo nach .claude/skills kopieren, danach wieder entfernen.
+- Beide Ausgänge vorher testen (ohne Leitplanken, mit Deny-Regel und Hook) und Screenshots sichern.
+
+Die Teilnehmer-Pakete enthalten diesen Ordner nicht.
